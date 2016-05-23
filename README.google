@@ -5,6 +5,7 @@ License File: LICENSE
 Description:
 CMake toolchain file and other scripts for the Android NDK.
 Local Modifications:
-LICENSE file has been created for compliance purposes. Not included in original
-distribution.
-Added build ID for debugging.
+- LICENSE file has been created for compliance purposes. Not included in original
+  distribution.
+- Added build ID for debugging.
+- Change default API level from 8 to 9.
