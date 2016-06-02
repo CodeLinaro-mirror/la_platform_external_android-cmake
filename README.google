@@ -9,3 +9,4 @@ Local Modifications:
   distribution.
 - Added build ID for debugging.
 - Change default API level from 8 to 9.
+- Allow Android libraries and headers located outside of the target sysroot.
